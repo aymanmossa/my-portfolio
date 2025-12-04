@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Fullstack .NET Developer - Building scalable web applications with ASP.NET Core, Entity Framework, and modern front-end technologies">
+    <title>Fullstack .NET Developer - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+        * {
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            background-attachment: fixed;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .glow-box {
+            box-shadow: 0 0 20px rgba(102, 126, 234, 0.3);
+        }
+
+        .glow-box:hover {
+            box-shadow: 0 0 30px rgba(102, 126, 234, 0.6);
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px) scale(1);
+            }
+
+            50% {
+                transform: translateY(-20px) scale(1.02);
+            }
+        }
+
+        @keyframes floati {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        @keyframes floatSmall1 {
+
+            0%,
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            50% {
+                transform: translate(10px, -20px) rotate(180deg);
+            }
+        }
+
+        @keyframes floatSmall2 {
+
+            0%,
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            50% {
+                transform: translate(-15px, -15px) rotate(-180deg);
+            }
+        }
+
+        @keyframes floatSmall3 {
+
+            0%,
+            100% {
+                transform: translate(0, 0) rotate(0deg);
+            }
+
+            50% {
+                transform: translate(20px, 10px) rotate(90deg);
+            }
+        }
+
+        .animate-float {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .animate-float-i {
+            animation: floati 6s ease-in-out infinite;
+        }
+
+        .animate-float-small-1 {
+            animation: floatSmall1 8s ease-in-out infinite;
+        }
+
+        .animate-float-small-2 {
+            animation: floatSmall2 7s ease-in-out infinite 1s;
+        }
+
+        .animate-float-small-3 {
+            animation: floatSmall3 9s ease-in-out infinite 2s;
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .slide-in-left.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .slide-in-right.visible {
+            opacity: 1;
+            transform: translateX(0);
+        }
+
+
+        .tabs-container {
+            margin-top: 1.5rem;
+        }
+
+        .tab-content {
+            opacity: 0;
+            transform: translateY(10px);
+            transition: opacity .25s ease-out, transform .25s ease-out;
+        }
+
+        .tab-hidden {
+            display: none !important;
+        }
+
+        .tab-content.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+
+
+        .navbar-blur {
+            backdrop-filter: blur(10px);
+            background-color: rgba(15, 12, 41, 0.8);
+        }
+
+        .typewriter-cursor {
+            display: inline-block;
+            width: 2px;
+            height: 1.2em;
+            background-color: #667eea;
+            margin-left: 4px;
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes blink {
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body class="text-white overflow-x-hidden">
+
+    <!-- Navbar -->
+    <nav id="navbar" class="fixed top-0 right-0 left-0 z-50 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-6 py-4">
+            <div class="flex justify-end items-center">
+                <div class="flex gap-8">
+                    <a href="#home"
+                        class="nav-link text-gray-300 hover:text-white transition-all duration-300 font-medium">Home</a>
+                    <a href="#about"
+                        class="nav-link text-gray-300 hover:text-white transition-all duration-300 font-medium">About</a>
+                    <a href="#portfolio"
+                        class="nav-link text-gray-300 hover:text-white transition-all duration-300 font-medium">Portfolio</a>
+                    <a href="#contact"
+                        class="nav-link text-gray-300 hover:text-white transition-all duration-300 font-medium">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center pt-20 px-6">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left: Text -->
+                <div class="space-y-6">
+                    <div
+                        class="inline-block px-4 py-2 bg-purple-900/30 border border-purple-500/50 rounded-full text-sm glow-box">
+                        🚀 Ready to Build
+                    </div>
+
+                    <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                        <span class="gradient-text">Fullstack .NET Developer</span>
+                    </h1>
+
+                    <p class="text-xl md:text-2xl text-gray-300">
+                        Designing and building scalable web applications with ASP.NET Core &amp; modern front-end
+                    </p>
+
+                    <div class="flex items-center gap-2 text-lg text-gray-400">
+                        <span id="typewriter-text" class="gradient-text font-semibold"></span>
+                        <span class="typewriter-cursor"></span>
+                    </div>
+
+                    <p class="text-gray-400 leading-relaxed">
+                        Specialized in building robust RESTful APIs with ASP.NET Core, Entity Framework, and SQL Server.
+                        Combining backend excellence with modern front-end technologies like Angular and React to
+                        deliver comprehensive full-stack solutions.
+                    </p>
+
+                <h3 class="text-left text-3xl md:text-4xl font-bold">
+                    <span class="block mt-1 text-white">Technical skills</span>
+                </h3>
+                    <span class="gradient-text block">Backend Development</span>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">C#</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">ASP.NET Core
+                            Core</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">ASP.NET MVC</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Web API</span>
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Entity Framework Core</span>
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">LINQ</span>
+                    </div>
+                    <span class="gradient-text block">Frontend Development</span>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">HTML5</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">ASP.NET
+                            Core</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">CSS3</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">JavaScript</span>
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">TypeScript</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">React</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Angular</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Bootstrap</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">jQuery</span>
+                    </div>
+                    <span class="gradient-text block">Database & Tools</span>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">SQL Server</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">MySQL</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">PostgreSQL</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">MongoDB</span>
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Git & GitHub</span>
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Postman</span>
+                    </div>
+                    <span class="gradient-text block">Architecture & Patterns</span>
+                    <div class="flex flex-wrap gap-3">
+                        <span
+                            class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">RESTful APIs</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Microservices</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">MVC Pattern</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Repository Pattern</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Dependency Injection</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">Clean Architecture</span>
+                        <span class="px-4 py-2 bg-blue-900/30 border border-blue-500/50 rounded-full text-sm">SOLID Principles</span>
+                    </div>
+                </div>
+
+                <!-- Right: Illustration -->
+                <div class="relative">
+                    <div class="animate-float">
+                        <div
+                            class="relative bg-gradient-to-br from-purple-900/40 to-blue-900/40 border border-purple-500/30 rounded-3xl p-8 glow-box">
+                            <!-- Monitor SVG -->
+                            <div class="bg-gray-900/50 rounded-xl p-6 border border-gray-700">
+                                <div class="flex gap-2 mb-4">
+                                    <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                                    <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                                </div>
+
+                                <!-- Code Snippet -->
+                                <div class="space-y-2 font-mono text-xs">
+                                    <div class="text-purple-400">public class <span
+                                            class="text-blue-400">WebApiController</span></div>
+                                    <div class="text-gray-500">{</div>
+                                    <div class="pl-4 text-green-400">// Building scalable APIs</div>
+                                    <div class="pl-4 text-yellow-400">[HttpGet]</div>
+                                    <div class="pl-4 text-blue-400">public async Task<span
+                                            class="text-purple-400">&lt;IActionResult&gt;</span></div>
+                                    <div class="pl-4 text-gray-300">GetData()</div>
+                                    <div class="pl-4 text-gray-500">{</div>
+                                    <div class="pl-8 text-purple-400">return Ok(data);</div>
+                                    <div class="pl-4 text-gray-500">}</div>
+                                    <div class="text-gray-500">}</div>
+                                </div>
+
+                                <!-- Tech Icons -->
+                                <div class="flex gap-4 mt-6 justify-center">
+                                    <div
+                                        class="w-12 h-12 bg-purple-600/30 rounded-lg flex items-center justify-center border border-purple-500/50 glow-box">
+                                        <span class="font-bold">.NET</span>
+                                    </div>
+                                    <div
+                                        class="w-12 h-12 bg-blue-600/30 rounded-lg flex items-center justify-center border border-blue-500/50 glow-box">
+                                        <span class="font-bold">C#</span>
+                                    </div>
+                                    <div
+                                        class="w-12 h-12 bg-indigo-600/30 rounded-lg flex items-center justify-center border border-indigo-500/50 glow-box">
+                                        <span class="font-bold">SQL</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Elements -->
+                    <div
+                        class="absolute top-10 -right-5 w-16 h-16 bg-purple-600/20 rounded-lg border border-purple-500/50 animate-float-small-1 glow-box">
+                    </div>
+                    <div
+                        class="absolute bottom-20 -left-5 w-12 h-12 bg-blue-600/20 rounded-lg border border-blue-500/50 animate-float-small-2 glow-box">
+                    </div>
+                    <div
+                        class="absolute top-1/2 -right-10 w-10 h-10 bg-indigo-600/20 rounded-lg border border-indigo-500/50 animate-float-small-3 glow-box">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="min-h-screen flex items-center py-20 px-6">
+        <div class="max-w-7xl mx-auto w-full">
+            <!-- Centered title -->
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-extrabold gradient-text mb-4">
+                    About Me
+                </h2>
+                <p class="mt-4 text-lg md:text-xl text-gray-400">
+                    Transforming ideas into robust web applications
+                </p>
+
+                <h3 class="text-left text-3xl md:text-4xl font-bold">
+                    <span class="gradient-text block">Hello, I'm</span>
+                    <span class="block mt-1 text-white">Ayman Mousa</span>
+                </h3>
+            </div>
+
+            <!-- MOBILE: image under title -->
+            <div class="mb-10 flex justify-center md:hidden fade-in-up">
+                <div class="relative">
+                    <div class="relative w-48 h-48 sm:w-56 sm:h-56 overflow-visible">
+                        <!-- outer glowing frame -->
+                        <div class="animate-float-i absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-500/30 to-blue-500/30
+                     border border-purple-400/70 shadow-[0_0_30px_rgba(129,140,248,0.7)]">
+                        </div>
+
+                        <!-- inner frame -->
+                        <div class="animate-float-i absolute inset-4 rounded-3xl border border-purple-200/80"></div>
+
+                        <!-- image bigger than frame -->
+                        <img src="images/AA.png" alt="Ayman Mousa" class="absolute bottom-0 left-1/2 -translate-x-1/2
+                        w-[140%] h-[140%] -translate-y-2
+                        object-cover rounded-3xl">
+                    </div>
+
+                    <!-- floating squares (mobile) -->
+                    <div class="absolute -top-3 -left-4 w-9 h-9 bg-purple-600/20 rounded-xl
+                   border border-purple-500/60 animate-float-small-1 glow-box">
+                    </div>
+                    <div class="absolute bottom-0 -right-5 w-8 h-8 bg-blue-600/20 rounded-xl
+                   border border-blue-500/60 animate-float-small-2 glow-box">
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAIN CONTENT -->
+            <div class="grid md:grid-cols-2 gap-12 items-start">
+                <!-- LEFT: text + bullets + buttons -->
+                <div class="space-y-6 fade-in-up">
+                    <p class="text-gray-300 leading-relaxed text-lg">
+                        I'm a passionate Fullstack .NET Developer with expertise in creating
+                        scalable, high-performance web applications. My focus is on delivering
+                        clean, maintainable code and exceptional user experiences.
+                    </p>
+
+                    <div class="space-y-3">
+                        <div class="flex items-start gap-3">
+                            <span class="text-purple-500 mt-1">✓</span>
+                            <span class="text-gray-300">
+                                Building RESTful APIs with ASP.NET Core and Web API
+                            </span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-purple-500 mt-1">✓</span>
+                            <span class="text-gray-300">
+                                Working with SQL Server &amp; Entity Framework Core
+                            </span>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="text-purple-500 mt-1">✓</span>
+                            <span class="text-gray-300">
+                                Front-end development with Angular, React &amp; modern CSS
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- buttons -->
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <a href="https://drive.google.com/file/d/15nxs582lXEcEV7t_PDgkNdIes3USnKtu/view?usp=sharing"
+                            target="_blank" class="px-8 py-3 bg-gradient-to-r from-purple-600 to-blue-600
+                      rounded-lg font-semibold hover:scale-105 hover:shadow-2xl
+                      hover:shadow-purple-500/50 transition-all duration-300">
+                            Get CV
+                        </a>
+                        <a href="#portfolio" class="px-8 py-3 border-2 border-purple-500/50 rounded-lg font-semibold
+                      hover:bg-purple-900/30 hover:scale-105 transition-all duration-300">
+                            View Projects
+                        </a>
+                    </div>
+                </div>
+
+                <!-- RIGHT: image for DESKTOP/TABLET -->
+                <div class="hidden md:flex relative justify-center lg:justify-end items-end fade-in-up">
+                    <div class="relative">
+                        <div class="relative w-56 h-56 lg:w-72 lg:h-72 overflow-visible">
+                            <!-- outer glowing frame -->
+                            <div class="absolute inset-0 rounded-3xl bg-gradient-to-br from-purple-500/30 to-blue-500/30
+                       border border-purple-400/70 shadow-[0_0_40px_rgba(129,140,248,0.8)] animate-float-i">
+                            </div>
+
+                            <!-- inner frame -->
+                            <div class="absolute inset-5 rounded-3xl border border-purple-200/80 animate-float-i">
+                            </div>
+
+                            <!-- image bigger than frame -->
+                            <img src="images/AA.png" alt="Ayman Mousa" class="absolute bottom-0 left-1/2 -translate-x-1/2
+                          w-[100%] h-[100%] -translate-y-3
+                          object-cover rounded-3xl">
+                        </div>
+                    </div>
+
+                    <!-- floating squares desktop -->
+                    <div class="absolute -top-4 -left-6 w-10 h-10 bg-purple-600/20 rounded-xl
+                   border border-purple-500/60 animate-float-small-1 glow-box">
+                    </div>
+                    <div class="absolute bottom-6 -right-8 w-10 h-10 bg-blue-600/20 rounded-xl
+                   border border-blue-500/60 animate-float-small-2 glow-box">
+                    </div>
+                    <div class="absolute top-1/2 -right-12 w-11 h-11 bg-indigo-600/20 rounded-xl
+                   border border-indigo-500/60 animate-float-small-3 glow-box">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                <div class="stat-card bg-gradient-to-br from-purple-900/30 to-blue-900/30
+                 border border-purple-500/30 rounded-2xl p-6 text-center
+                 glow-box fade-in-up">
+                    <div class="text-4xl font-bold gradient-text mb-2">4+</div>
+                    <div class="text-gray-400">Total Projects</div>
+                </div>
+
+                <div class="stat-card bg-gradient-to-br from-purple-900/30 to-blue-900/30
+                 border border-purple-500/30 rounded-2xl p-6 text-center
+                 glow-box fade-in-up" style="transition-delay: 0.1s;">
+                    <div class="text-4xl font-bold gradient-text mb-2">2+</div>
+                    <div class="text-gray-400">Certificates</div>
+                </div>
+
+                <div class="stat-card bg-gradient-to-br from-purple-900/30 to-blue-900/30
+                 border border-purple-500/30 rounded-2xl p-6 text-center
+                 glow-box fade-in-up" style="transition-delay: 0.2s;">
+                    <div class="text-4xl font-bold gradient-text mb-2">1+</div>
+                    <div class="text-gray-400">Years of Experience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Showcase Section -->
+    <section id="portfolio" class="min-h-screen py-20 px-6">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Portfolio Showcase</h2>
+                <p class="text-xl text-gray-400">Explore real-world projects, and certifications</p>
+            </div>
+
+            <!-- Tabs -->
+            <div class="flex justify-center mb-4 fade-in-up">
+                <div class="inline-flex bg-gray-900/50 border border-purple-500/30 rounded-full p-2 gap-2">
+                    <button
+                        class="tab-btn px-8 py-3 rounded-full font-semibold transition-all duration-300 bg-gradient-to-r from-purple-600 to-blue-600 glow-box"
+                        data-tab="projects">
+                        Projects
+                    </button>
+                    <!-- <button
+                        class="tab-btn px-8 py-3 rounded-full font-semibold transition-all duration-300 text-gray-400 hover:text-white"
+                        data-tab="techstack">
+                        Tech Stack
+                    </button> -->
+                    <button
+                        class="tab-btn px-8 py-3 rounded-full font-semibold transition-all duration-300 text-gray-400 hover:text-white"
+                        data-tab="certificates">
+                        Certificates
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab Panels Wrapper (all same area) -->
+            <div class="tabs-container">
+
+                <!-- Tab Content: Projects -->
+                <div id="projects" class="tab-content active grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 0 -->
+                    <div
+                        class="project-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl overflow-hidden glow-box hover:scale-105 transition-all duration-300">
+                        <div
+                            class="h-48 bg-gradient-to-br from-purple-600 to-blue-600 flex items-center justify-center">
+
+                            <div class="relative w-full aspect-[16/9] overflow-hidden
+            bg-gradient-to-br from-purple-600 to-blue-600 rounded-t-2xl">
+                                <img src="images/portfolio-mock.png" alt="Portfolio preview"
+                                    class="block w-full h-full object-contain">
+                            </div>
+
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="text-xl font-bold">Portfolio</h3>
+                            <p class="text-gray-400 text-sm">A modern, responsive portfolio website showcasing my skills
+                                as a Software Engineer specializing in backend development and .NET technologies.</p>
+                            <div class="flex flex-wrap gap-2">
+
+                            </div>
+                            <div class="flex gap-3 pt-2">
+                                <a target="_blank" href="https://aymanmossa.github.io/Real-Estate/"
+                                    class="text-purple-400 hover:text-purple-300 text-sm font-semibold">Live Demo
+                                    →</a>
+                                <a target="_blank" href="https://github.com/aymanmossa/Real-Estate"
+                                    class="text-blue-400 hover:text-blue-300 text-sm font-semibold">Source Code
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 1 -->
+                    <div
+                        class="project-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl overflow-hidden glow-box hover:scale-105 transition-all duration-300">
+                        <div
+                            class="h-48 bg-gradient-to-br from-purple-600 to-blue-600 flex items-center justify-center">
+
+                            <div class="relative w-full aspect-[16/9] overflow-hidden
+            bg-gradient-to-br from-purple-600 to-blue-600 rounded-t-2xl">
+                                <img src="images/darak.png" alt="Darak preview"
+                                    class="block w-full h-full object-contain">
+                            </div>
+
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="text-xl font-bold">Darak</h3>
+                            <p class="text-gray-400 text-sm">Darak is a real estate platform that allows users to buy
+                                and sell properties.</p>
+                            <div class="flex flex-wrap gap-2">
+
+                            </div>
+                            <div class="flex gap-3 pt-2">
+                                <a target="_blank" href="https://aymanmossa.github.io/Real-Estate/"
+                                    class="text-purple-400 hover:text-purple-300 text-sm font-semibold">Live Demo
+                                    →</a>
+                                <a target="_blank" href="https://github.com/aymanmossa/Real-Estate"
+                                    class="text-blue-400 hover:text-blue-300 text-sm font-semibold">Source Code
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Project 2 -->
+                    <div
+                        class="project-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl overflow-hidden glow-box hover:scale-105 transition-all duration-300">
+                        <div
+                            class="h-48 bg-gradient-to-br from-purple-600 to-blue-600 flex items-center justify-center">
+                            <!-- header (replace your current h-48 div) -->
+                            <div class="relative w-full aspect-[16/9] overflow-hidden
+            bg-gradient-to-br from-purple-600 to-blue-600 rounded-t-2xl">
+                                <img src="images/MyFood-Mock.png" alt="MyFood preview"
+                                    class="block w-full h-full object-contain">
+                            </div>
+
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="text-xl font-bold">MyFood</h3>
+                            <p class="text-gray-400 text-sm">MyFood is food recipe app that allows users to search for
+                                recipes and save them to their favorite list.</p>
+                            <div class="flex flex-wrap gap-2">
+
+                            </div>
+                            <div class="flex gap-3 pt-2">
+                                <a target="_blank" href="https://aymanmossa.github.io/Food-Man/"
+                                    class="text-purple-400 hover:text-purple-300 text-sm font-semibold">Live Demo
+                                    →</a>
+                                <a target="_blank" href="https://github.com/aymanmossa/Food-Man"
+                                    class="text-blue-400 hover:text-blue-300 text-sm font-semibold">Source Code
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div
+                        class="project-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl overflow-hidden glow-box hover:scale-105 transition-all duration-300">
+                        <div
+                            class="h-48 bg-gradient-to-br from-purple-600 to-blue-600 flex items-center justify-center">
+                            <!-- header (replace your current h-48 div) -->
+                            <div class="relative w-full aspect-[16/9] overflow-hidden
+            bg-gradient-to-br from-purple-600 to-blue-600 rounded-t-2xl">
+                                <img src="images/weathter-Mock.png" alt="MyFood preview"
+                                    class="block w-full h-full object-contain">
+                            </div>
+
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="text-xl font-bold">Weather App</h3>
+                            <p class="text-gray-400 text-sm">Weather App is a weather app that allows users to search
+                                for
+                                weather and save them to their favorite list.</p>
+                            <div class="flex flex-wrap gap-2">
+
+                            </div>
+                            <div class="flex gap-3 pt-2">
+                                <a target="_blank" href="https://aymanmossa.github.io/Weather-Forecast/"
+                                    class="text-purple-400 hover:text-purple-300 text-sm font-semibold">Live Demo
+                                    →</a>
+                                <a target="_blank" href="https://github.com/aymanmossa/Weather-Forecast"
+                                    class="text-blue-400 hover:text-blue-300 text-sm font-semibold">Source Code
+                                    →</a>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+                <!-- Tab Content: Tech Stack -->
+                <!-- <div id="techstack" class="tab-content tab-hidden grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <br>
+                        <div class="text-4xl mb-3">
+                            <h2 class="text-4xl md:text-4xl font-bold gradient-text mb-4">.NET</h2>
+                        </div>
+                        <br>
+                        <div class="font-semibold">.NET</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/?size=100&id=teULeYjvuR4y&format=png&color=000000"
+                                alt="c-sharp" /></div>
+                        <div class="font-semibold">C Sharp</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/?size=100&id=59890&format=png&color=000000" alt="asp_net" />
+                        </div>
+                        <div class="font-semibold">ASP.NET Core</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/sql.png" alt="sql" /></div>
+                        <div class="font-semibold">SQL Server</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/?size=100&id=1BC75jFEBED6&format=png&color=000000"
+                                alt="entity_framework" /></div>
+                        <div class="font-semibold">Entity Framework</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/html-5.png" alt="html5" /></div>
+                        <div class="font-semibold">HTML5</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/css3.png" alt="css3" /></div>
+                        <div class="font-semibold">CSS3</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/javascript.png" alt="javascript" /></div>
+                        <div class="font-semibold">JavaScript</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/tailwind_css.png" alt="tailwind_css" /></div>
+                        <div class="font-semibold">Tailwind CSS</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/bootstrap.png" alt="bootstrap" /></div>
+                        <div class="font-semibold">Bootstrap</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/git.png" alt="git" /></div>
+                        <div class="font-semibold">Git/GitHub</div>
+                    </div>
+                    <div
+                        class="tech-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-6 text-center glow-box hover:scale-110 transition-all duration-300">
+                        <div class="text-4xl mb-3"><img width="64" height="64" class="w-full h-full"
+                                src="https://img.icons8.com/nolan/64/angularjs.png" alt="angularjs" /></div>
+                        <div class="font-semibold">Angular</div>
+                    </div>
+                </div> -->
+
+                <!-- Tab Content: Certificates -->
+                <div id="certificates" class="tab-content tab-hidden grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div
+                        class="project-card bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl overflow-hidden glow-box hover:scale-105 transition-all duration-300">
+                        <div
+                            class="h-48 bg-gradient-to-br from-purple-600 to-blue-600 flex items-center justify-center">
+                            <div class="text-center">
+                                <div class="text-6xl mb-2"><img src="images/Db f.png" alt=""></div>
+                            </div>
+                        </div>
+                        <div class="p-6 space-y-4">
+                            <h3 class="text-xl font-bold">Database Fundamentals</h3>
+                            <div class="flex flex-wrap gap-2">
+
+                            </div>
+                            <div class="flex gap-3 pt-2">
+                                <a href="https://drive.google.com/file/d/16vtrPUAJfRTc9QptufPEaonXIMBB25Vh/view?usp=sharing"
+                                    class="text-purple-400 hover:text-purple-300 text-sm font-semibold"
+                                    target="_blank">View Certificate
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="min-h-screen flex items-center py-20 px-6">
+        <div class="max-w-7xl mx-auto w-full">
+            <div class="text-center mb-16 fade-in-up">
+                <h2 class="text-4xl md:text-5xl font-bold gradient-text mb-4">Contact Me</h2>
+                <p class="text-xl text-gray-400">Have a project or collaboration in mind? Let's talk</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Left: Form -->
+                <div class="slide-in-left">
+                    <form id="contact-form" class="space-y-6" action="https://formsubmit.co/aymanmossa35@gmail.com"
+                        method="POST">
+                        <div>
+                            <label class="block text-gray-300 mb-2 font-semibold">Name</label>
+                            <input type="text" id="name" name="name" required
+                                class="w-full px-4 py-3 bg-gray-900/50 border border-purple-500/30 rounded-lg focus:outline-none focus:border-purple-500 transition-all duration-300 text-white">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-300 mb-2 font-semibold">Email</label>
+                            <input type="email" id="email" name="email" required
+                                class="w-full px-4 py-3 bg-gray-900/50 border border-purple-500/30 rounded-lg focus:outline-none focus:border-purple-500 transition-all duration-300 text-white">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-300 mb-2 font-semibold">Subject</label>
+                            <input type="text" id="subject" name="subject" required
+                                class="w-full px-4 py-3 bg-gray-900/50 border border-purple-500/30 rounded-lg focus:outline-none focus:border-purple-500 transition-all duration-300 text-white">
+                        </div>
+
+                        <div>
+                            <label class="block text-gray-300 mb-2 font-semibold">Message</label>
+                            <textarea id="message" name="message" required rows="5"
+                                class="w-full px-4 py-3 bg-gray-900/50 border border-purple-500/30 rounded-lg focus:outline-none focus:border-purple-500 transition-all duration-300 text-white resize-none"></textarea>
+                        </div>
+
+                        <!-- Hidden inputs for FormSubmit configuration -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+
+                        <button type="submit"
+                            class="w-full px-8 py-4 bg-gradient-to-r from-purple-600 to-blue-600 rounded-lg font-semibold hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/50 transition-all duration-300">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Right: Quick Info -->
+                <div class="slide-in-right space-y-6">
+                    <div
+                        class="bg-gradient-to-br from-purple-900/30 to-blue-900/30 border border-purple-500/30 rounded-2xl p-8 glow-box">
+                        <h3 class="text-2xl font-bold mb-6 gradient-text">Quick Info</h3>
+
+                        <div class="space-y-4">
+                            <div class="flex items-start gap-4">
+                                <div class="text-2xl">📧</div>
+                                <div>
+                                    <div class="font-semibold text-gray-300">Email</div>
+                                    <div class="text-gray-400">aymanmossa35@gmail.com</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="text-2xl">📍</div>
+                                <div>
+                                    <div class="font-semibold text-gray-300">Location</div>
+                                    <div class="text-gray-400">Available Remotely</div>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-4">
+                                <div class="text-2xl">💼</div>
+                                <div>
+                                    <div class="font-semibold text-gray-300">Availability</div>
+                                    <div class="text-gray-400">Open to freelance and remote roles</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-8 pt-8 border-t border-purple-500/30">
+                            <h4 class="font-semibold mb-4 text-gray-300">Connect With Me</h4>
+                            <div class="flex gap-4">
+                                <a href="https://www.linkedin.com/in/ayman-mousa/" target="_blank"
+                                    class="w-12 h-12 bg-blue-900/50 border border-blue-500/50 rounded-lg flex items-center justify-center font-bold hover:scale-110 hover:bg-blue-900/70 transition-all duration-300 glow-box">
+                                    <img src="https://img.icons8.com/?size=100&id=44019&format=png&color=000000" alt="">
+                                </a>
+                                <a href="https://wa.me/+201283508234" target="_blank"
+                                    class="w-12 h-12 bg-purple-900/50 border border-purple-500/50 rounded-lg flex items-center justify-center font-bold hover:scale-110 hover:bg-purple-900/70 transition-all duration-300 glow-box">
+                                    <img src="https://img.icons8.com/?size=100&id=43677&format=png&color=000000" alt="">
+                                </a>
+                                <a href="http://t.me/aymvn911" target="_blank"
+                                    class="w-12 h-12 bg-indigo-900/50 border border-indigo-500/50 rounded-lg flex items-center justify-center font-bold hover:scale-110 hover:bg-indigo-900/70 transition-all duration-300 glow-box">
+                                    <img src="https://img.icons8.com/?size=100&id=114954&format=png&color=000000"
+                                        alt="">
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-purple-500/20">
+        <div class="max-w-7xl mx-auto text-center text-gray-400">
+            <p>© 2025 Fullstack .NET Developer – All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // Typewriter Effect
+        const phrases = ['API Designer', 'Clean Code Lover'];
+        let phraseIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typewriterElement = document.getElementById('typewriter-text');
+
+        function typeWriter() {
+            const currentPhrase = phrases[phraseIndex];
+
+            if (isDeleting) {
+                typewriterElement.textContent = currentPhrase.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterElement.textContent = currentPhrase.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            if (!isDeleting && charIndex === currentPhrase.length) {
+                setTimeout(() => isDeleting = true, 2000);
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                phraseIndex = (phraseIndex + 1) % phrases.length;
+            }
+
+            const speed = isDeleting ? 50 : 100;
+            setTimeout(typeWriter, speed);
+        }
+
+        typeWriter();
+
+        // Navbar Blur Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('navbar-blur');
+            } else {
+                navbar.classList.remove('navbar-blur');
+            }
+        });
+
+        // Smooth Scrolling for Nav Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // Active Nav Link Highlight
+        const sections = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        const observerOptions = {
+            threshold: 0.3
+        };
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    navLinks.forEach(link => {
+                        link.classList.remove('text-white', 'font-bold');
+                        link.classList.add('text-gray-300');
+                        if (link.getAttribute('href') === `#${id}`) {
+                            link.classList.remove('text-gray-300');
+                            link.classList.add('text-white', 'font-bold');
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        sections.forEach(section => sectionObserver.observe(section));
+
+        // Scroll-Triggered Animations
+        const animatedElements = document.querySelectorAll('.fade-in-up, .slide-in-left, .slide-in-right');
+
+        const animationObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        animatedElements.forEach(el => animationObserver.observe(el));
+
+        // Staggered Stats Animation
+        const statCards = document.querySelectorAll('.stat-card');
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        statCards.forEach(card => statsObserver.observe(card));
+
+        // Tab Switching
+        const tabButtons = document.querySelectorAll('.tab-btn');
+        const tabContents = document.querySelectorAll('.tab-content');
+
+        tabButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const tabName = button.getAttribute('data-tab');
+
+                tabButtons.forEach(btn => {
+                    btn.classList.remove('bg-gradient-to-r', 'from-purple-600', 'to-blue-600', 'glow-box');
+                    btn.classList.add('text-gray-400');
+                });
+                button.classList.add('bg-gradient-to-r', 'from-purple-600', 'to-blue-600', 'glow-box');
+                button.classList.remove('text-gray-400');
+
+                tabContents.forEach(content => {
+                    content.classList.add('tab-hidden');
+                    content.classList.remove('active');
+                });
+
+                const activeTab = document.getElementById(tabName);
+                activeTab.classList.remove('tab-hidden');
+                activeTab.classList.add('active');
+
+                const portfolioSection = document.getElementById('portfolio');
+                portfolioSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+
+
+        // Form Validation
+        const contactForm = document.getElementById('contact-form');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            if (!name || !email || !subject || !message) {
+                alert('Please fill in all fields');
+                return;
+            }
+
+            const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailPattern.test(email)) {
+                alert('Please enter a valid email address');
+                return;
+            }
+
+            const submitBtn = contactForm.querySelector('button[type="submit"]');
+            const originalBtnText = submitBtn.innerText;
+            submitBtn.innerText = 'Sending...';
+            submitBtn.disabled = true;
+
+            fetch("https://formsubmit.co/ajax/aymanmossa35@gmail.com", {
+                method: "POST",
+                headers: {
+                    'Content-Type': 'application/json',
+                    'Accept': 'application/json'
+                },
+                body: JSON.stringify({
+                    name: name,
+                    email: email,
+                    subject: subject,
+                    message: message,
+                    _captcha: "false",
+                    _template: "table"
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    alert('Message sent successfully!');
+                    contactForm.reset();
+                })
+                .catch(error => {
+                    console.error('Error:', error);
+                    alert('Trying standard submission...');
+                    contactForm.submit();
+                })
+                .finally(() => {
+                    submitBtn.innerText = originalBtnText;
+                    submitBtn.disabled = false;
+                });
+
+        });
+    </script>
+</body>
+
+</html>
